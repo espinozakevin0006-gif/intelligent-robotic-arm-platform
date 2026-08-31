@@ -5,6 +5,9 @@
 | `README.md` | current documentation | recruiter-facing overview and validation boundary |
 | `PROJECT_STATUS.md` | current authority | capability-by-capability claims and contradictions |
 | `docs/` | current documentation | deep narrative; `00_START_HERE.md` is the entry point |
+| `docs/SOFTWARE_ENGINEERING_REVIEW.md` | current review guide | contracts, fault containment, technical debt |
+| `docs/CONFIGURATION.md` | current setup guide | machine-specific configuration and safe migration |
+| `docs/DEMO_EVIDENCE_GUIDE.md` | current evidence guide | demo sequence and quantitative evidence layout |
 | `software/python/current/` | mixed current snapshot | not every file is authoritative; use `CODE_INVENTORY.md` |
 | `software/python/visual_servo/` | experimental | newest feedback/recovery controller; physical series incomplete |
 | `experiments/calibration/` | experiment/history | camera, ArUco, and hand-eye utilities |
@@ -29,4 +32,3 @@ For a contested claim, use physical evidence and current source, then `PROJECT_S
 ## Machine-specific configuration
 
 Development scripts contain `COM6`, `C:\robot_kinematics`, and `C:\camera_calibration`. These are local configuration, not portable defaults. Review them before hardware use.
-

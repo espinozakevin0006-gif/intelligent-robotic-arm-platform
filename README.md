@@ -6,6 +6,19 @@
 
 [Project status](PROJECT_STATUS.md) | [Start here](docs/00_START_HERE.md) | [Architecture](docs/02_system_architecture.md) | [Failures](docs/15_failures_debugging.md) | [Testing](docs/16_testing_validation.md) | [Code inventory](docs/CODE_INVENTORY.md)
 
+## 60-second technical review
+
+If you are reviewing this as a software or robotics engineer:
+
+1. Read the [capability status matrix](PROJECT_STATUS.md) to separate demonstrated, experimental, historical, and missing work.
+2. Inspect the [system architecture](docs/02_system_architecture.md) for compute/hardware boundaries and feedback semantics.
+3. Review the four core model modules: [`joint_model.py`](software/python/current/joint_model.py), [`forward_kinematics.py`](software/python/current/forward_kinematics.py), [`inverse_kinematics.py`](software/python/current/inverse_kinematics.py), and [`approach_planner.py`](software/python/current/approach_planner.py).
+4. Run the [hardware-safe tests](tests/test_core_kinematics.py).
+5. Read the [Cartesian miss case study](docs/15_failures_debugging.md#case-7---low-fk-residual-did-not-predict-physical-position).
+6. Use the [software-engineering review](docs/SOFTWARE_ENGINEERING_REVIEW.md) for contracts, fault boundaries, and technical debt.
+
+The most important design point is that the repository does not treat internally consistent math as proof of physical accuracy.
+
 ## Evidence to add
 
 The package does not contain publishable robot media, so no image is implied here. The highest-value additions are:
@@ -184,6 +197,9 @@ See [the repository map](docs/REPOSITORY_MAP.md) and [code inventory](docs/CODE_
 
 | Topic | Document |
 |---|---|
+| Software-engineering review | [docs/SOFTWARE_ENGINEERING_REVIEW.md](docs/SOFTWARE_ENGINEERING_REVIEW.md) |
+| Configuration and portability | [docs/CONFIGURATION.md](docs/CONFIGURATION.md) |
+| Demo and evidence capture | [docs/DEMO_EVIDENCE_GUIDE.md](docs/DEMO_EVIDENCE_GUIDE.md) |
 | Architecture and boundaries | [docs/02_system_architecture.md](docs/02_system_architecture.md) |
 | Mechanical and actuator design | [docs/03_mechanical_design.md](docs/03_mechanical_design.md), [docs/04_actuators_reductions.md](docs/04_actuators_reductions.md) |
 | Electrical and embedded control | [docs/05_electrical_system.md](docs/05_electrical_system.md), [docs/06_embedded_firmware.md](docs/06_embedded_firmware.md) |
