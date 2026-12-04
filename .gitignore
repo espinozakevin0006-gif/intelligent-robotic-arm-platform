@@ -217,7 +217,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-```gitignore
 # =========================
 # ROS2
 # =========================
@@ -236,4 +235,3 @@ log/
 # =========================
 
 .vscode/.browse.c_cpp.db*
-```
