@@ -35,4 +35,4 @@ rosdep install --from-paths src --ignore-src -r -y
 colcon build
 ```
 
-The build path covers the public host workspace. Full bench reproduction requires the matching controller firmware, as-built wiring, and verified joint references. Use the [demonstration evidence guide](docs/DEMO_EVIDENCE_GUIDE.md) to record a continuous manual run with the operator command path visible.
+Both public packages, `robot_arm_interfaces` and `robot_arm_core`, built with `colcon` in a fresh ROS 2 Jazzy workspace on Ubuntu 24.04. The build path covers the public host workspace. Full bench reproduction requires the matching controller firmware, as-built wiring, and verified joint references. Use the [demonstration evidence guide](docs/DEMO_EVIDENCE_GUIDE.md) to record a continuous manual run with the operator command path visible.
